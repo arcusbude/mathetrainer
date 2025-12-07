@@ -1,0 +1,31 @@
+{
+  "name": "mathetrainer/app",
+  "description": "Privater Mathetrainer für automatisch generierte Übungsblätter.",
+  "type": "project",
+  "license": "proprietary",
+
+
+  "autoload": {
+    "psr-4": {
+      "Mathetrainer\\": "classes/Mathetrainer/"
+    }
+  },
+
+  "autoload-dev": {
+    "psr-4": {
+      "Mathetrainer\\Tests\\": "tests/Mathetrainer/"
+    }
+  },
+
+  "require": {
+    "php": ">=8.1",
+    "tecnickcom/tcpdf": "^6.10"
+  },
+
+  "config": {
+    "allow-plugins": {
+      "composer/installers": false,
+      "oomphinc/composer-installers-extender": false
+    }
+  }
+}
